@@ -1,0 +1,6 @@
+{
+  "name": "Kyrgyz Yurt — Living Heritage",
+  "description": "An immersive digital cultural museum dedicated to the architecture, craftsmanship, interior traditions, and living heritage of the traditional Kyrgyz yurt (Boz Üy).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
